@@ -40,4 +40,4 @@ Please see list of events from "spartanEvents.ts"
         onUserUpdateImageProfile(dataEvent);
         onUserUpdateProfile(dataEvent);
     }
-}
+    }

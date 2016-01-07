@@ -41,3 +41,5 @@ Please see list of events from "spartanEvents.ts"
         onUserUpdateProfile(dataEvent);
     }
     }
+
+**Best practice for Stalk architecture and data flow.**

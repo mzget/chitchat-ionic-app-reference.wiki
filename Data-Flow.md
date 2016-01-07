@@ -2,7 +2,7 @@ Most of **Stalk service api** implement request/response for get somethings but 
 
 Please see list of events from "spartanEvents.ts"
 
-module absSpartan {
+    module absSpartan {
     export interface IChatServerListener {
         onChat(data);
         onLeaveRoom(data);

@@ -1,2 +1,0 @@
-Contacts List Thinking Component.
-

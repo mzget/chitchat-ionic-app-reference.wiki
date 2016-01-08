@@ -1,3 +1,14 @@
+**Contacts List Thinking Concept.**
+Breaking screen layout.
+  - User Profile.
+  - Favorite Groups.
+  - Organization Groups.
+  - Project-Base Groups.
+  - Private Groups.
+  - Team Members.
+
+
+
 **ChatLogs thinking concept.**
 
 Breaking ChatLogs screen. For single item of chat logs list.

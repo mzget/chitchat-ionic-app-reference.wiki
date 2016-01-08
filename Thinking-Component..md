@@ -13,4 +13,5 @@ The Way to get necessary data. You need to implemented "ChatLogsService" object 
   - **onAddRoomAccess**
   - **onChatData**
   - **onUpdatedLastAccessTime**
-and "ChatLogsService" need to trigger first call of "getUnreadMessages()" by "OnRoomAccess" data ready event.
+
+and "ChatLogsService" need to trigger first call of "getUnreadMessages()" by "**OnRoomAccess**" data ready event.

@@ -1,5 +1,6 @@
 **Contacts List Thinking Concept.**
-Breaking screen layout.
+
+Breaking screen components.
   - User Profile.
   - Favorite Groups.
   - Organization Groups.
@@ -11,7 +12,7 @@ Breaking screen layout.
 
 **ChatLogs thinking concept.**
 
-Breaking ChatLogs screen. For single item of chat logs list.
+Breaking ChatLogs screen components. For single item of chat logs list.
   - Image of chat room.
   - Name of chat room.
   - last message.
@@ -26,3 +27,28 @@ The Way to get necessary data. You need to implemented "**ChatLogsService**" obj
   - **onUpdatedLastAccessTime**
 
 and "ChatLogsService" need to trigger first call of "getUnreadMessages()" by "**OnRoomAccess**" data ready event.
+
+
+**Chatroom Thinking Concept.**
+
+Breaking screen component.
+  - Menu items.
+  - Message Typing area.
+  - Send button.
+  - Message Options button. 
+    - Sticker Message.
+    - Image Message.
+    - File Message.
+    - Voice Message.
+    - Video Message.
+    - Location Message.
+  - Out-coming message area.
+    - Message display.
+    - Message time.
+    - Message reader count.
+  - In-coming message area.
+    - Message display.
+    - Message time.
+    - Message reader count.
+    - Sender avatar.
+    - Sender name.

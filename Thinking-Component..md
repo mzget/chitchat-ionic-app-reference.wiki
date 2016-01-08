@@ -1,1 +1,2 @@
-qwerty
+ChatLogs thinking concept. 
+

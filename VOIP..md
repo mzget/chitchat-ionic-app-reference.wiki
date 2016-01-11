@@ -1,1 +1,0 @@
-For handle "VOIP" feature. We need WebRTCService class for manage background job, voip events etc.  

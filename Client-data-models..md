@@ -13,8 +13,9 @@ Three data collections above same like server-side used. But client-side we need
 
 **UnreadMessage Model** for store unreadMessage info of rooms like count, last message info. 
 
-
+public class RealmUnreadMessage extends RealmObject {
     @PrimaryKey
     private String rid;
     private int count;
     private RealmUnreadMessageBody message; 
+}

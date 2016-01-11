@@ -3,5 +3,4 @@ Most of **Stalk service api** implement request/response for get somethings but 
 Please see list of events from "spartanEvents.ts"
 
 **Best practice for Stalk architecture and data flow.**
-
-![Stalk application architecture.](https://drive.google.com/open?id=0B1n5kCEWJ0PzZnNRQmt1S0hfc0U)
+![](https://drive.google.com/open?id=0B1n5kCEWJ0PzZnNRQmt1S0hfc0U)

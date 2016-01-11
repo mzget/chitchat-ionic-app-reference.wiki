@@ -15,3 +15,8 @@ The **WebRTCService** class need to implemented "**IRTCListener**" interface tha
 - **onVoiceCall** listener called when someone incoming voice-call to you.
 - **onHangupCall** listener called when your contact is hangup call.
 - **onTheLineIsBusy** listener called when target contact you calling is not available. 
+
+**WebRTCClient**
+
+The most of native "WebRTC" core API that you need to handle them all. To manage peer-connection established, media streaming configuration and data channels. 
+**WebRTCClient** that created for this job. 

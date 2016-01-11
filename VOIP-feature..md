@@ -23,4 +23,5 @@ The most of native "WebRTC" core API that you need to handle them all. To manage
 
 - Connecting to signaling server.
 - Receive rtcCallId from signaling server.
+- Start and setup local media steam.
 - Send video call request to contact via **ServerAPIProvider.videoCallRequest** that require 3 params(token, targetId, rtcCallId).  

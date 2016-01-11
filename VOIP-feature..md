@@ -24,5 +24,5 @@ The most of native "WebRTC" core API that you need to handle them all. To manage
 - Connecting to signaling server.
 - Receive rtcCallId from signaling server.
 - Start and setup local media steam.
-- Manage peerConnection established via signaling server.
+[Manage PeerConnection established via signaling server](https://github.com/mzget/stalk-ionic-sample/wiki/PeerConnection-established.)
 - Send video call request to contact via **ServerAPIProvider.videoCallRequest** that require 3 params(token, targetId, rtcCallId).  

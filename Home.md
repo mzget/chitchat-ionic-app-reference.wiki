@@ -3,7 +3,7 @@
 * **[Application architecture and data Flow](https://github.com/mzget/stalk-ionic-sample/wiki/Data-Flow)**
 
 * **[Data-Models](https://github.com/mzget/stalk-ionic-sample/wiki/Data-Models)**
-
+* **[Data-access-layer.](https://github.com/mzget/stalk-ionic-sample/wiki/Data-access-layer.)**
 * **[Thinking-Component](https://github.com/mzget/stalk-ionic-sample/wiki/Thinking-Component.)**
 
 * **[VOIP-feature](https://github.com/mzget/stalk-ionic-sample/wiki/VOIP-feature.)**

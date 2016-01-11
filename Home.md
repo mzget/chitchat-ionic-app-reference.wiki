@@ -1,5 +1,9 @@
 Welcome to the stalk-ionic-sample wiki!
 
-**[Data-Flow](https://github.com/mzget/stalk-ionic-sample/wiki/Data-Flow)**
+* **[Data-Flow](https://github.com/mzget/stalk-ionic-sample/wiki/Data-Flow)**
 
-**[Data-Models](https://github.com/mzget/stalk-ionic-sample/wiki/Data-Models)**
+* **[Data-Models](https://github.com/mzget/stalk-ionic-sample/wiki/Data-Models)**
+
+* **[Thinking-Component](https://github.com/mzget/stalk-ionic-sample/wiki/Thinking-Component.)**
+
+* **[VOIP-feature](https://github.com/mzget/stalk-ionic-sample/wiki/VOIP-feature.)**

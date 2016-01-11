@@ -1,0 +1,1 @@
+Most of data-model need an object to control access permission of CRUD operation.

@@ -21,8 +21,7 @@ The **WebRTCService** class need to implemented "**IRTCListener**" interface tha
 The most of native "WebRTC" core API that you need to handle them all. To manage peer-connection established, media streaming configuration and data channels. 
 **WebRTCClient** that created for this job. 
 
-- Connecting to signaling server.
+- Connecting to signaling server, And [Manage PeerConnection established via signaling server](https://github.com/mzget/stalk-ionic-sample/wiki/PeerConnection-established.)
 - Receive rtcCallId from signaling server.
 - Start and setup local media steam.
-[Manage PeerConnection established via signaling server](https://github.com/mzget/stalk-ionic-sample/wiki/PeerConnection-established.)
 - Send video call request to contact via **ServerAPIProvider.videoCallRequest** that require 3 params(token, targetId, rtcCallId).  

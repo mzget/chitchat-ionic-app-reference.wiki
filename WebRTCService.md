@@ -8,3 +8,6 @@ The WebRTCService class need to implemented "IRTCListener" interface that force 
         onHangupCall(dataEvent);
         onTheLineIsBusy(dataEvent);
     }
+
+- onVideoCall listener called when someone incoming video-call to you.
+- onVoiceCall listener called when someone incoming voice-call to you.

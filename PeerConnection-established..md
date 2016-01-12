@@ -21,6 +21,42 @@ When **onId** called you need to implement "onCallReady" function below.
         }
     }
 
+When **onMessage** called you need to implement "onInit" function.
+
+     private Emitter.Listener onMessage = new Emitter.Listener() {
+            @Override
+            public void call(Object... args) {
+                JSONObject data = (JSONObject) args[0];
+                try {
+                    String from = data.getString("from");
+                    String type = data.getString("type");
+                    JSONObject payload = null;
+                    if(type.equals("init")) {
+                        mListener.onInit(data.getString("platform"));
+                    }
+                    else {
+                        payload = data.getJSONObject("payload");
+                    }
+
+                    // if peer is unknown, try to add him
+                    if(!peers.containsKey(from)) {
+                        // if MAX_PEER is reach, ignore the call
+                        int endPoint = findEndPoint();
+                        if(endPoint != MAX_PEER) {
+                            Peer peer = addPeer(from, endPoint);
+                            peer.pc.addStream(localMediaStream);
+                            commandMap.get(type).execute(from, payload);
+                        }
+                    } else {
+                        commandMap.get(type).execute(from, payload);
+                    }
+                } catch (JSONException e) {
+                    e.printStackTrace();
+                }
+            }
+        };
+
+
 ### Please notice 
 **callerId** it not a same **callId**. callId is your signalling id , callerId is a target contact signalling id.
 ==> **answer()** function call when you have in-comming call from other contact with **callerId**. 

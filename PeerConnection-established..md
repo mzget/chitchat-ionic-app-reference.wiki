@@ -11,19 +11,20 @@ First of all we need to connect signaling server via socket.io-client and wait f
 - onId --> called when signaling server sent callId to your client.
 - onMessage --> called when Icecandidate connection establish. 
 
-When **onId** called you need to implement "onCallReady" function below.
+For handling socket message we implement "MessageHandler" Class like this.
 
-    public void onCallReady(String myCallId) {
-        if (callerId != null) {
-                answer(callerId);
-        } else {
-            call(myCallId);
+    private class MessageHandler {
+        private HashMap<String, Command> commandMap;
+
+        private MessageHandler() {
+            this.commandMap = new HashMap<>();
+            commandMap.put("init", new CreateOfferCommand());
+            commandMap.put("offer", new CreateAnswerCommand());
+            commandMap.put("answer", new SetRemoteSDPCommand());
+            commandMap.put("candidate", new AddIceCandidateCommand());
         }
-    }
 
-When **onMessage** called you need to implement "onInit" function.
-
-     private Emitter.Listener onMessage = new Emitter.Listener() {
+        private Emitter.Listener onMessage = new Emitter.Listener() {
             @Override
             public void call(Object... args) {
                 JSONObject data = (JSONObject) args[0];
@@ -56,6 +57,34 @@ When **onMessage** called you need to implement "onInit" function.
             }
         };
 
+        private Emitter.Listener onId = new Emitter.Listener() {
+            @Override
+            public void call(Object... args) {
+                String id = (String) args[0];
+                mListener.onCallReady(id);
+            }
+        };
+    }
+
+When **onId** called you need to implement "onCallReady" function below.
+
+    public void onCallReady(String myCallId) {
+        if (callerId != null) {
+            answer(callerId);
+        } else {
+            call(myCallId);
+        }
+    }
+
+When **onMessage** called you need to implement "onInit" function.
+
+    public void onInit(String platform) {
+        if (platform.equalsIgnoreCase("web")) {
+            //To do.
+            - Start Local media stream.
+            - Send 'readyToStream' event to signalling server.
+        }
+    }
 
 ### Please notice 
 **callerId** it not a same **callId**. callId is your signalling id , callerId is a target contact signalling id.

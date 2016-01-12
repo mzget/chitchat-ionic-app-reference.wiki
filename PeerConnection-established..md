@@ -28,13 +28,13 @@ The step you need to do.
 - Send "init" message to signalling server.
 
         public void sendMessage(String to, String type, JSONObject payload) throws JSONException {
-        JSONObject message = new JSONObject();
-        message.put("to", to);
-        message.put("type", type);
-        message.put("payload", payload);
-        message.put("platform", "android");
-        client.emit("message", message);
-    }
+            JSONObject message = new JSONObject();
+            message.put("to", to);
+            message.put("type", type);
+            message.put("payload", payload);
+            message.put("platform", "android");
+            client.emit("message", message);
+        }
 
 ==> call() function use when you want to call to other contact. 
 Below is the step you need to do.

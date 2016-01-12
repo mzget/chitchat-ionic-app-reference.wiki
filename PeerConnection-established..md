@@ -16,11 +16,13 @@ When **onId** called you need to implement "onCallReady" function below
     public void onCallReady(String myCallId) {
         if (callerId != null) {
             try {
-                **answer**(callerId);
+                answer(callerId);
             } catch (JSONException e) {
                 e.printStackTrace();
             }
         } else {
-            **call**(myCallId);
+            call(myCallId);
         }
     }
+
+**Please notice** _callerId_ it not a same _callId_. callId is your signalling id , callerId is a target contact signallig id.

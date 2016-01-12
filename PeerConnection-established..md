@@ -7,3 +7,6 @@ First of all we need to connect signaling server via socket.io-client and wait f
         client.on("message", messageHandler.onMessage);
         client.connect(); 
     }
+
+- onId --> called when signaling server sent callId to client.
+- onMessage --> called . 

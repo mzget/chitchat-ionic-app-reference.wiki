@@ -4,5 +4,4 @@
 * **[Client-side-data-models.](https://github.com/mzget/stalk-ionic-sample/wiki/Client-side-data-models.)**
 * **[Data-access-layer.](https://github.com/mzget/stalk-ionic-sample/wiki/Data-access-layer.)**
 * **[Thinking-Component](https://github.com/mzget/stalk-ionic-sample/wiki/Thinking-Component.)**
-
 * **[VOIP-feature](https://github.com/mzget/stalk-ionic-sample/wiki/VOIP-feature.)**

@@ -40,26 +40,26 @@ The step you need to do.
 Below is the step you need to do.
 - Send video call request to chat-server. 
 
-    serverAPIProvider.videoCallRequest(contactId, myRtcCallId, new SimpleListener<JSONObject>() {
-        @Override
-        public void callback(JSONObject jsonObject) {
-            if (jsonObject.getInt("code") == 500) {
-                String message = jsonObject.getString("message");
-                if (irtcCallResponse != null) {
-                    irtcCallResponse.CallResponse(false, message);
+        serverAPIProvider.videoCallRequest(contactId, myRtcCallId, new SimpleListener<JSONObject>() {
+            @Override
+            public void callback(JSONObject jsonObject) {
+                if (jsonObject.getInt("code") == 500) {
+                    String message = jsonObject.getString("message");
+                    if (irtcCallResponse != null) {
+                        irtcCallResponse.CallResponse(false, message);
+                    }
                 }
             }
-        }
-    });
+        });
     
 - Start Local media stream.
 - Send 'readyToStream' event to signalling server.
 
-    private void readyToStream(String name) {
-        JSONObject message = new JSONObject();
-        message.put("name", name);
-        client.emit("readyToStream", message);
-    }
+        private void readyToStream(String name) {
+            JSONObject message = new JSONObject();
+            message.put("name", name);
+            client.emit("readyToStream", message);
+        }
     
 
 

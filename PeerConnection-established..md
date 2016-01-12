@@ -25,4 +25,4 @@ When **onId** called you need to implement "onCallReady" function below
         }
     }
 
-**Please notice** _callerId_ it not a same _callId_. callId is your signalling id , callerId is a target contact signallig id.
+# Please notice **callerId** it not a same **callId**. callId is your signalling id , callerId is a target contact signalling id.

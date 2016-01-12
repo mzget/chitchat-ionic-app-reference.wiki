@@ -8,9 +8,6 @@ First of all we need to connect signaling server via socket.io-client and wait f
         client.connect(); 
     }
 
-- onId --> called when signaling server sent callId to your client.
-- onMessage --> called when Icecandidate connection establish. 
-
 For handling socket message we implement "MessageHandler" Class like this.
 
     private class MessageHandler {
@@ -65,6 +62,9 @@ For handling socket message we implement "MessageHandler" Class like this.
             }
         };
     }
+    
+- onId --> called when signaling server sent callId to your client.
+- onMessage --> called when Icecandidate connection establish. 
 
 When **onId** called you need to implement "onCallReady" function below.
 

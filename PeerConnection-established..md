@@ -8,5 +8,19 @@ First of all we need to connect signaling server via socket.io-client and wait f
         client.connect(); 
     }
 
-- onId --> called when signaling server sent callId to client.
-- onMessage --> called . 
+- onId --> called when signaling server sent callId to your client.
+- onMessage --> called when Icecandidate connection establish. 
+
+When **onId** called you need to implement "onCallReady" function below
+
+    public void onCallReady(String myCallId) {
+        if (callerId != null) {
+            try {
+                **answer**(callerId);
+            } catch (JSONException e) {
+                e.printStackTrace();
+            }
+        } else {
+            **call**(myCallId);
+        }
+    }

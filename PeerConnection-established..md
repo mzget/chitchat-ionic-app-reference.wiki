@@ -26,9 +26,7 @@ When **onId** called you need to implement "onCallReady" function below
 answer() function
 call() function use when you want to call to other contact. Below is the step you need to do.
 - Send video call request to chat-server. 
-    
-    {
-        serverAPIProvider.videoCallRequest(contactId, myRtcCallId, new SimpleListener<JSONObject>() {
+    serverAPIProvider.videoCallRequest(contactId, myRtcCallId, new SimpleListener<JSONObject>() {
         @Override
         public void callback(JSONObject jsonObject) {
             if (jsonObject.getInt("code") == 500) {
@@ -38,5 +36,17 @@ call() function use when you want to call to other contact. Below is the step yo
                 }
             }
         }
-        });
+    });
+    
+- Start Local media stream.
+- Send 'readyToStream' event to signalling server.
+    private void readyToStream(String name) {
+        System.err.println("readyToStream");
+        try {
+            JSONObject message = new JSONObject();
+            message.put("name", name);
+            client.emit("readyToStream", message);
+        } catch (JSONException e) {
+            e.printStackTrace();
+        }
     }

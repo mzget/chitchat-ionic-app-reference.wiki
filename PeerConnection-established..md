@@ -1,8 +1,21 @@
-PeerConnection establish mechanism is one of three significant tasks to do when you want to integrate WebRTC feature. 
+**PeerConnection establish mechanism** is one of three significant tasks to do when you want to integrate WebRTC feature. 
 
-First of all we need to connect signaling server via socket.io-client and wait for receive 2 events.
+First of all we need to connect signaling server via socket.io-client and subscribe for receive 2 events.
 
+    private Socket client;
+    public void sendMessage(String to, String type, JSONObject payload) {
+        JSONObject message = new JSONObject();
+        message.put("to", to);
+        message.put("type", type);
+        message.put("payload", payload);
+        message.put("platform", "android");
+        client.emit("message", message);
+    }
+
+In **WebRtcClient** constructor we need to init socket-client.
+    
     {
+        client = IO.socket(host);
         client.on("id", messageHandler.onId);
         client.on("message", messageHandler.onMessage);
         client.connect(); 
@@ -90,17 +103,8 @@ When **onMessage** called you need to implement "onInit" function.
 **callerId** it not a same **callId**. callId is your signalling id , callerId is a target contact signalling id.
 ==> **answer()** function call when you have in-comming call from other contact with **callerId**. 
 The step you need to do.
-- Send "init" message type to signalling server. **Exam** `sendMessage(callerId, "init", null);`
-
-        public void sendMessage(String to, String type, JSONObject payload) throws JSONException {
-            JSONObject message = new JSONObject();
-            message.put("to", to);
-            message.put("type", type);
-            message.put("payload", payload);
-            message.put("platform", "android");
-            client.emit("message", message);
-        }
-
+- Send "init" message type to signalling server.
+ **Exam** `socket.sendMessage(callerId, "init", null);`
 - Start Local media stream.
 - Send 'readyToStream' event to signalling server.
 

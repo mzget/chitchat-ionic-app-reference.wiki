@@ -1,3 +1,5 @@
+## VOIP calling diagram.
+
 ![VOIP calling diagram.](https://github.com/mzget/stalk-ionic-sample/wiki/WebRTC_calling_sequence.png)
 
 **WebRTCService.**

@@ -4,4 +4,4 @@ Please see list of events from "spartanEvents.ts"
 
 **Best practice for Stalk architecture and data flow.**
 
-![](https://drive.google.com/file/d/0B1n5kCEWJ0PzZnNRQmt1S0hfc0U/view?usp=sharing)
+![](https://github.com/mzget/stalk-ionic-sample/wiki/STALK APP ARCHITECTURE.png)

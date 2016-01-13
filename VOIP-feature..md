@@ -2,6 +2,8 @@
 
 ![VOIP calling diagram.](https://github.com/mzget/stalk-ionic-sample/wiki/WebRTC_calling_sequence.png)
 
+### STALK-VOIP Architecture.
+
 ![STALK-VOIP Architecture.](https://github.com/mzget/stalk-ionic-sample/wiki/STALK_VOIP_APPLICATION_ARCHITECTURE.png)
 
 **WebRTCService.**

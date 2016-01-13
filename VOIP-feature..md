@@ -1,3 +1,7 @@
+## VOIP calling diagram.
+
+![VOIP calling diagram.](https://github.com/mzget/stalk-ionic-sample/wiki/WebRTC_calling_sequence.png)
+
 **WebRTCService.**
 
 For handle "VOIP" feature. We need **WebRTCService** class for manage background job, voip events etc.  
@@ -21,7 +25,7 @@ The **WebRTCService** class need to implemented "**IRTCListener**" interface tha
 The most of native "WebRTC" core API that you need to handle them all. To manage peer-connection established, media streaming configuration and data channels. 
 **WebRTCClient** that created for this job. 
 
-- Connecting to signaling server, And [Manage PeerConnection established via signaling server](https://github.com/mzget/stalk-ionic-sample/wiki/PeerConnection-established.)
+- Connecting to signaling server, And Manage [PeerConnection established via signaling server](https://github.com/mzget/stalk-ionic-sample/wiki/PeerConnection-established.)
 - Setup local media steam.
 - Manage remote stream.
 - Send and received IceConnectionState, SignalingState, onIceCandidate, onCreateSessionDescription.

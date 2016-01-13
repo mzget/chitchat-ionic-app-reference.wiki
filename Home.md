@@ -10,13 +10,10 @@
 ### STALK Service Client API.
 
 **Android Client.**
-
 [https://github.com/mzget/stalk-droid-client](https://github.com/mzget/stalk-droid-client)
 
 **JavaScript Client.**
-
 [https://github.com/mzget/stalk-javascript-client](https://github.com/mzget/stalk-javascript-client)
 
 **Unity3D C# Client**
-
 [https://github.com/mzget/stalk-c-sharp-unity3d-client](https://github.com/mzget/stalk-c-sharp-unity3d-client)

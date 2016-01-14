@@ -43,9 +43,12 @@ The most of native "WebRTC" core API that you need to handle them all. To manage
     public void hangupCall(String myId, String contactId)
     public void theLineIsBusy(String contactId) 
     
-Call **videoCallRequest** when you need to call to other contact.
+Call **videoCallRequest** or **voiceCallRequest** when you need to call to other contact.
+
    `targetId : string` is a userId of target contact.
+
    `myRtcId : string` is a your callId it provide from signalling server.
+
    `callback : function` is a function that call when server response. 
    When fail to call it will response "HTTPcode == 500" with reason. We need to cancel call.  
      

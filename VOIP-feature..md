@@ -38,17 +38,27 @@ The most of native "WebRTC" core API that you need to handle them all. To manage
 
 **ServerAPIProvider** provide some function for VOIP service.
 
-    public void videoCallRequest(String targetId, String myRtcId, final SimpleListener<JSONObject> callback) 
-    public void voiceCallRequest(String targetId, String myRtcId, final SimpleListener<JSONObject> callback)
+    public void videoCallRequest(String contactId, String myRtcId, final SimpleListener<JSONObject> callback) 
+    public void voiceCallRequest(String contactId, String myRtcId, final SimpleListener<JSONObject> callback)
     public void hangupCall(String myId, String contactId)
     public void theLineIsBusy(String contactId) 
     
 Call **videoCallRequest** or **voiceCallRequest** when you need to call to other contact.
 
-   `targetId : string` is a userId of target contact.
+   `contactId : string` is a userId of target contact.
 
    `myRtcId : string` is a your callId it provide from signalling server.
 
    `callback : function` is a function that call when server response. 
    When fail to call it will response "HTTPcode == 500" with reason. We need to cancel call.  
+   
+Call **hangupCall** when you need to canceledCall for some scenario. Like
+- User press back button.
+- User press endCall button.
+- User press noAnswerCall button. 
+
+Call **theLineIsBusy** when **WebRTCService.onVideoCall, onVoiceCall** is comming you need to handle call status like lineIsBusy or lineIsIdle status.
+
+
+
      

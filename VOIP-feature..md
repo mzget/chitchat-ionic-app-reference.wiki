@@ -1,12 +1,12 @@
-### VOIP calling diagram.
+## VOIP calling diagram.
 
 ![VOIP calling diagram.](https://github.com/mzget/stalk-ionic-sample/wiki/WebRTC_calling_sequence.png)
 
-### STALK-VOIP Architecture.
+## STALK-VOIP Architecture.
 
 ![STALK-VOIP Architecture.](https://github.com/mzget/stalk-ionic-sample/wiki/STALK_VOIP_APPLICATION_ARCHITECTURE.png)
 
-**WebRTCService.**
+### WebRTCService.
 
 For handle "VOIP" feature. We need **WebRTCService** class for manage background job, voip events etc.  
 
@@ -24,7 +24,7 @@ The **WebRTCService** class need to implemented "**IRTCListener**" interface tha
 - **onHangupCall** listener called when your contact is hangup call.
 - **onTheLineIsBusy** listener called when target contact you calling is not available. 
 
-**WebRTCClient.**
+### WebRTCClient.
 
 The most of native "WebRTC" core API that you need to handle them all. To manage peer-connection established, media streaming configuration and data channels. 
 **WebRTCClient** that created for this job. 
@@ -33,3 +33,19 @@ The most of native "WebRTC" core API that you need to handle them all. To manage
 - Setup local media steam.
 - Manage remote stream.
 - Send and received IceConnectionState, SignalingState, onIceCandidate, onCreateSessionDescription.
+
+### ServerAPIProvider.
+
+**ServerAPIProvider** provide some function for VOIP service.
+
+    public void videoCallRequest(String targetId, String myRtcId, final SimpleListener<JSONObject> callback) 
+    public void voiceCallRequest(String targetId, String myRtcId, final SimpleListener<JSONObject> callback)
+    public void hangupCall(String myId, String contactId)
+    public void theLineIsBusy(String contactId) 
+    
+Call **videoCallRequest** when you need to call to other contact.
+   `targetId : string` is a userId of target contact.
+   `myRtcId : string` is a your callId it provide from signalling server.
+   `callback : function` is a function that call when server response. 
+   When fail to call it will response "HTTPcode == 500" with reason. We need to cancel call.  
+     

@@ -8,4 +8,4 @@ Breaking ChatLogs screen components. For single item of chat logs list.
 * last message time.
 * unread message count.
 
-The Way to get necessary data. You need to implemented "ChatLogsService" object for handle most of logic and data received.
+The Way to get necessary data. You need to implemented **"ChatLogsService"** object for handle most of logic and data received.

@@ -1,13 +1,5 @@
-**Contacts List Thinking Concept.**
-
-Breaking screen components.
-  - User Profile.
-  - Favorite Groups.
-  - Organization Groups.
-  - Project-Base Groups.
-  - Private Groups.
-  - Team Members.
-
+Contacts List Thinking Concept.
+[Home,-Contacts-List.](https://github.com/mzget/stalk-ionic-sample/wiki/Home,-Contacts-List.)
 
 
 **ChatLogs thinking concept.**

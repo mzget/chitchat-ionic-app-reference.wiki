@@ -1,5 +1,7 @@
 **Chatroom Thinking Concept.**
 
+![ChatRoom sequence diagram.](https://github.com/mzget/stalk-ionic-sample/wiki/ChatRoom-sequence-dia.png)
+
 Breaking screen component.
   - Menu items.
   - Message Typing area.

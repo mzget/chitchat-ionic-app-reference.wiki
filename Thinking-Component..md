@@ -17,24 +17,5 @@ and "ChatLogsService" need to trigger first call of "getUnreadMessages()" by "**
 
 **Chatroom Thinking Concept.**
 
-Breaking screen component.
-  - Menu items.
-  - Message Typing area.
-  - Send button.
-  - Message Options button. 
-    - Sticker Message.
-    - Image Message.
-    - File Message.
-    - Voice Message.
-    - Video Message.
-    - Location Message.
-  - Out-coming message area.
-    - Message display.
-    - Message time.
-    - Message reader count.
-  - In-coming message area.
-    - Message display.
-    - Message time.
-    - Message reader count.
-    - Sender avatar.
-    - Sender name.
+[Chat-Room-Page.](https://github.com/mzget/stalk-ionic-sample/wiki/Chat-Room-Page.)
+ 

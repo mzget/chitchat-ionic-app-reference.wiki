@@ -2,7 +2,6 @@
 
 [Home,-Contacts-List.](https://github.com/mzget/stalk-ionic-sample/wiki/Home,-Contacts-List.)
 
-
 **ChatLogs Thinking Concept.**
 
 [Chatlogs-Page.](https://github.com/mzget/stalk-ionic-sample/wiki/Chatlogs-Page.)

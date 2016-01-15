@@ -21,3 +21,5 @@ Breaking screen component.
     - Message reader count.
     - Sender avatar.
     - Sender name.
+    
+    

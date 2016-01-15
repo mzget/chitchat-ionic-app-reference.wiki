@@ -1,4 +1,5 @@
-Contacts List Thinking Concept.
+**Contacts List Thinking Concept.**
+
 [Home,-Contacts-List.](https://github.com/mzget/stalk-ionic-sample/wiki/Home,-Contacts-List.)
 
 

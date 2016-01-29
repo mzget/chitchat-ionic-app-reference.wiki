@@ -16,6 +16,9 @@ For handle CRUD operation of **"Room"** objects.
     public void removeAll()
 
 **MessageDAL.**
-For handle CRUD operation of **"Message"** objects.
+For handle CRUD operation of **"Message"** persistent layer.
 
     public void removeAll()
+
+**ContactsDAL**
+For handle CRUD of **Contacts** persistent layer.

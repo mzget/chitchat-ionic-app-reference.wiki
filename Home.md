@@ -5,7 +5,7 @@
 * **[Data-access-layer.](https://github.com/mzget/stalk-ionic-sample/wiki/Data-access-layer.)**
 * **[Thinking-Component](https://github.com/mzget/stalk-ionic-sample/wiki/Thinking-Component.)**
 * **[VOIP-feature](https://github.com/mzget/stalk-ionic-sample/wiki/VOIP-feature.)**
-
+* **[A network connectivity handler.](https://github.com/mzget/stalk-ionic-sample/wiki/A-network-connectivity-handler.)**
 
 ### STALK Service Client API.
 

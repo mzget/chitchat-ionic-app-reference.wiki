@@ -1,0 +1,1 @@
+- **When socket disconnect scenario.**

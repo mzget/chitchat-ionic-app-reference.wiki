@@ -1,3 +1,6 @@
+### Stalk Architecture Overview!!!
+![Stalk Architecture Overview](https://github.com/mzget/stalk-ionic-sample/wiki/Stalk-architecture-overview.png)
+
 ### Welcome to the stalk-ionic-sample wiki!
 
 * **[Application architecture and data Flow](https://github.com/mzget/stalk-ionic-sample/wiki/Application-architecture-and-data-Flow)**

@@ -1,5 +1,5 @@
 ### Stalk Architecture Overview!!!
-![Stalk Architecture Overview](https://github.com/mzget/stalk-ionic-sample/wiki/Stalk-architecture-overview.png)
+[Stalk architecture overview.](https://github.com/mzget/stalk-ionic-sample/wiki/Stalk-Architecture-Overview)
 
 ### Welcome to the stalk-ionic-sample wiki!
 

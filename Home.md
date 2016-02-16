@@ -1,4 +1,5 @@
 [Stalk architecture overview.](https://github.com/mzget/stalk-ionic-sample/wiki/Stalk-Architecture-Overview)
+
 [ChitChat data structure diagram.](https://github.com/mzget/stalk-ionic-sample/wiki/ChitChat-Data-Structure-Diagram)
 
 ### Welcome to the stalk-ionic-sample wiki!

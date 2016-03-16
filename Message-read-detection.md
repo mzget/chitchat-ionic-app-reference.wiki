@@ -18,6 +18,6 @@
 ### Who read my message.
 
 There are some method to know how many or who read your message.
-1. Get message from server.
-2. Server sent message to you.
-    In some case server never sent message to you perhaps you are not online or not joining room. Thus you need to get message readers manual from server.
+    1. Get message from server.
+    2. Server sent message to you.
+        In some case server never sent message to you perhaps you are not online or not joining room. Thus you need to get message readers manual from server.

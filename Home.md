@@ -9,6 +9,7 @@
 * **[Thinking-Component](https://github.com/mzget/stalk-ionic-sample/wiki/Thinking-Component.)**
 * **[VOIP-feature](https://github.com/mzget/stalk-ionic-sample/wiki/VOIP-feature.)**
 * **[A network connectivity handler.](https://github.com/mzget/stalk-ionic-sample/wiki/A-network-connectivity-handler.)**
+* [Message read detection](https://github.com/mzget/stalk-ionic-sample/wiki/Message-read-detection)
 
 ### STALK Service Client API.
 

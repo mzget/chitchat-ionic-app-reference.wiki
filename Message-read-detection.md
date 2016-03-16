@@ -16,3 +16,7 @@
         **->** Call update message chunk.
 
 ### Who read my message.
+
+There are some method to know how many or who read your message.
+1. Get message from server.
+2. Server sent message to you. In some case server never sent message to you perhaps 

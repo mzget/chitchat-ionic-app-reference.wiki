@@ -20,6 +20,9 @@
 There are some method to know how many or who read your message.
 
     1. Get message from server.
+        When you join room success you need to call "updateWhoReadMyMessages" function. 
+    And then server will sent you for some record of readers info.
+
     2. Server sent message to you.
         In some case server never sent message to you perhaps you are not online or not joining room. 
     Thus you need to get message readers manual from server.

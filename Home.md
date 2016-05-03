@@ -24,3 +24,6 @@
 
 ### STALK Service Server API.
 [https://github.com/mzget/stalk-service-api/wiki](https://github.com/mzget/stalk-service-api/wiki)
+
+
+[Getting started with chitchat-rfl](https://github.com/mzget/stalk-ionic-sample/wiki/Introducing_ChitChat-RFL)

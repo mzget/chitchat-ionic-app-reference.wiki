@@ -1,3 +1,4 @@
+* [Getting started with chitchat-rfl](https://github.com/mzget/stalk-ionic-sample/wiki/Introducing_ChitChat-RFL)
 * [Stalk architecture overview.](https://github.com/mzget/stalk-ionic-sample/wiki/Stalk-Architecture-Overview)
 * [ChitChat data structure diagram.](https://github.com/mzget/stalk-ionic-sample/wiki/ChitChat-Data-Structure-Diagram)
 
@@ -24,6 +25,3 @@
 
 ### STALK Service Server API.
 [https://github.com/mzget/stalk-service-api/wiki](https://github.com/mzget/stalk-service-api/wiki)
-
-
-[Getting started with chitchat-rfl](https://github.com/mzget/stalk-ionic-sample/wiki/Introducing_ChitChat-RFL)

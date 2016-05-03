@@ -1,4 +1,4 @@
-Getting start with "ChitChat-RFL"
+Getting start with "ChitChat-RFL" Powered by ChitChat dedicate service.
 
 ChitChat-RFL Web client.
 * [http://chitchat.ahoo.co.th/www/web.html](http://chitchat.ahoo.co.th/www/web.html)
@@ -15,3 +15,12 @@ ChitChat-RFL IOS client.
 * มีคำถาม call เก็ต กับ อะตอมครับ
 
 **Features**
+
+ChitChat a messaging for team communication.
+ChitChat_RFL is a messaging service dedicate for single company.
+
+ChitChat provide a group by Org chart or project-base that created by team admin.
+- Organization chart group.
+- Project-base group.
+- Private group.
+- Direct message.

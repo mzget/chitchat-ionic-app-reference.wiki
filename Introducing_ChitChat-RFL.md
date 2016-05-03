@@ -24,3 +24,6 @@ ChitChat provide a group by Org chart or project-base that created by team admin
 - Project-base group.
 - Private group.
 - Direct message.
+
+
+PS. ถึงจะยังห่วยอยู่แต่ต้องช่วยๆกันทดลองใช้นะครับ 

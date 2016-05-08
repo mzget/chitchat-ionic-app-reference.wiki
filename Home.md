@@ -26,5 +26,6 @@
 ### STALK Service Server API.
 [https://github.com/mzget/stalk-service-api/wiki](https://github.com/mzget/stalk-service-api/wiki)
 
-**Release**
+**Release Notes**
+
 [ChitChat-WebClient-release-v.0.1.2](https://github.com/mzget/stalk-ionic-sample/wiki/ChitChat-WebClient-release-v.0.1.2)

@@ -5,7 +5,7 @@
 * Code improvements.
 * Upgrade angular.js and ionic and more minor dependency.
 
-**How to clear cache when you browser is not update version.**
+**How to clear cache when your browser is not update version.**
 
     * Press F12 to open Chrome Developer Tools (will pop up from bottom)
     * Click settings "gear" icon in top-right corner

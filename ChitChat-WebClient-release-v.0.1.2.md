@@ -1,9 +1,17 @@
-(WebClient)What's New in Release 0.1.2
+**(WebClient)What's New in Release 0.1.2**
 
 * Fixed: Map viewer and share location problem.
 * Change layout in chat room info header.
 * Code improvements.
 * Upgrade angular.js and ionic and more minor dependency.
+
+**How to clear cache when you browser is not update version.**
+
+    * Press F12 to open Chrome Developer Tools (will pop up from bottom)
+    * Click settings "gear" icon in top-right corner
+    * Under General check Disable cache
+    * Reload page and re-enable caching by un-checking this box
+
 
 
 ... STALK TEAM ...

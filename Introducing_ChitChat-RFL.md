@@ -12,7 +12,7 @@ ChitChat-RFL IOS client.
 **How to use**.
 * ลงทะเบียนเข้าใช้จากหน้า web client.
 * ยังไม่มีระบบลืมรหัสผ่าน และรีเซ็ตพาสเวิรด <มีลบ user ออกอย่างเดียว>
-* **มีคำถาม call เก็ต กับ อะตอม ครับ**
+* **มีคำถาม หรือข้อสงสัย ติดต่อ ห้องโปรแกรมเมอร์ครับ**
 
 **Features**
 
@@ -26,4 +26,4 @@ ChitChat provide a group by Org chart or project-base that created by team admin
 - Direct message.
 
 
-PS. ถึงจะยังห่วยอยู่แต่ต้องช่วยๆกันทดลองใช้นะครับ 
+**PS. ถึงจะยังห่วยอยู่แต่ต้องช่วยๆกันทดลองใช้นะครับ **

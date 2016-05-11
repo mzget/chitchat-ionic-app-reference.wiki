@@ -1,9 +1,14 @@
-**(WebClient)What's New in Release 0.1.2**
-
+**(WebClient) 
+What's New in Release 0.1.2**
 * Fixed: Map viewer and share location problem.
 * Change layout in chat room info header.
 * Code improvements.
 * Upgrade angular.js and ionic and more minor dependency.
+
+**What's New in Release 0.1.3**
+* Fixed : get lastMessageTime crash when join new room.
+* Fixed : Freezing right sidebar layout when user toggle sidebar. 
+
 
 **How to clear cache when your browser is not update version.**
 

@@ -28,4 +28,4 @@
 
 **Release Notes**
 
-[ChitChat-WebClient-release-v.0.1.2](https://github.com/mzget/stalk-ionic-sample/wiki/ChitChat-WebClient-release-v.0.1.2)
+[ChitChat-web-client-release-note](https://github.com/mzget/stalk-ionic-sample/wiki/ChitChat-web-client-release-note)

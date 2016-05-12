@@ -7,6 +7,7 @@
 **What's New in Release 0.1.3**
 * Fixed : get lastMessageTime crash when join new room.
 * Fixed : Freezing right sidebar layout when user toggle sidebar. 
+* Upgrade : localforage offline storage to 1.4.1
 
 
 **How to clear cache when your browser is not update version.**

@@ -3,7 +3,7 @@ Getting start with "ChitChat-RFL" Powered by ChitChat dedicate service.
 ChitChat-RFL Web client.
 * [http://chitchat.ahoo.co.th/www-old/web.html](http://chitchat.ahoo.co.th/www-old/web.html)
 
-* [For beta version v.0.2.0-rc](chitchat.ahoo.co.th)
+* [For beta version v.0.2.0-rc](http://chitchat.ahoo.co.th)
 
 ChitChat-RFL Android client.
 * [https://play.google.com/store/apps/details?id=com.ahoostudio.chitchat&hl=en](https://play.google.com/store/apps/details?id=com.ahoostudio.chitchat&hl=en)

@@ -14,6 +14,7 @@
 * Text highlight for income, outcome messages.
 * Use angular-material dialog instead ionic-modal.
 * Displaying full size image in image dialog.
+[Join beta version](http://chitchat.ahoo.co.th/beta/web.html)
 
 
 **How to clear cache when your browser is not update version.**

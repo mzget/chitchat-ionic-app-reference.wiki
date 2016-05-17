@@ -1,4 +1,4 @@
-**Getting start with "ChitChat-RFL" Powered by ChitChat dedicate service.**
+# Getting start with "ChitChat-RFL" Powered by ChitChat dedicate service.
 
 **Features**
 
@@ -15,15 +15,15 @@ ChitChat app provide a group by Org chart or project-base that created by team a
 - First class messages encrypted.
 - Support across all your devices. 
 
-ChitChat-RFL Web client.
+**ChitChat-RFL Web client.**
 * [For stable version v.0.1.3](http://chitchat.ahoo.co.th/www-old/web.html)
 
 * [For beta version v.0.2.0-rc](http://chitchat.ahoo.co.th)
 
-ChitChat-RFL Android client.
+**ChitChat-RFL Android client.**
 * [https://play.google.com/store/apps/details?id=com.ahoostudio.chitchat&hl=en](https://play.google.com/store/apps/details?id=com.ahoostudio.chitchat&hl=en)
 
-ChitChat-RFL IOS client.
+**ChitChat-RFL IOS client.**
 * Wait for deploy to store.
 
 **How to use**.

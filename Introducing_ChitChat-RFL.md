@@ -3,6 +3,7 @@
 **Features**
 
 ChitChat is a messaging platform for team communication.
+
 ChitChat_RFL is a messaging app dedicate for single company.
 
 ChitChat app provide a group by Org chart or project-base that created by team admin.

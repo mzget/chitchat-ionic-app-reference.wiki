@@ -1,7 +1,21 @@
-Getting start with "ChitChat-RFL" Powered by ChitChat dedicate service.
+**Getting start with "ChitChat-RFL" Powered by ChitChat dedicate service.**
+
+**Features**
+
+ChitChat is a messaging platform for team communication.
+ChitChat_RFL is a messaging app dedicate for single company.
+
+ChitChat app provide a group by Org chart or project-base that created by team admin.
+- Organization chart group.
+- Project-base group.
+- Private group.
+- Direct message.
+- Support many type messages.
+- First class messages encrypted.
+- Support across all your devices. 
 
 ChitChat-RFL Web client.
-* [http://chitchat.ahoo.co.th/www-old/web.html](http://chitchat.ahoo.co.th/www-old/web.html)
+* [For stable version v.0.1.3](http://chitchat.ahoo.co.th/www-old/web.html)
 
 * [For beta version v.0.2.0-rc](http://chitchat.ahoo.co.th)
 
@@ -16,16 +30,8 @@ ChitChat-RFL IOS client.
 * ยังไม่มีระบบลืมรหัสผ่าน และรีเซ็ตพาสเวิรด <มีลบ user ออกอย่างเดียว>
 * **มีคำถาม หรือข้อสงสัย ติดต่อ ห้องโปรแกรมเมอร์ครับ**
 
-**Features**
-
-ChitChat a messaging for team communication.
-ChitChat_RFL is a messaging service dedicate for single company.
-
-ChitChat provide a group by Org chart or project-base that created by team admin.
-- Organization chart group.
-- Project-base group.
-- Private group.
-- Direct message.
-
+**Has any requests features or bugs issues**
+* Left your issues or any messages to our developers at 
+[http://git.animation-genius.com/prathan/chitchatbugreport/issues](http://git.animation-genius.com/prathan/chitchatbugreport/issues)
 
 ### PS. ถึงจะยังห่วยอยู่แต่ต้องช่วยๆกันทดลองใช้นะครับ

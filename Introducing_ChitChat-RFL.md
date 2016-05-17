@@ -1,4 +1,4 @@
-# Getting start with "ChitChat-RFL" Powered by ChitChat dedicate service.
+**Getting start with "ChitChat-RFL" Powered by ChitChat dedicate service.**
 
 **Features**
 
@@ -33,6 +33,7 @@ ChitChat app provide a group by Org chart or project-base that created by team a
 
 **Has any requests features or bugs issues**
 * Left your issues or any messages to our developers at 
+
 [http://git.animation-genius.com/prathan/chitchatbugreport/issues](http://git.animation-genius.com/prathan/chitchatbugreport/issues)
 
 ### PS. ถึงจะยังห่วยอยู่แต่ต้องช่วยๆกันทดลองใช้นะครับ

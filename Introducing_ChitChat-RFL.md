@@ -20,11 +20,12 @@ ChitChat app provide a group by Org chart or project-base that created by team a
 
 * [For beta version v.0.2.0-rc](http://chitchat.ahoo.co.th)
 
-**ChitChat-RFL Android client.**
+**ChitChat-RFL Android client.** (90% support for Android 6.0+)
 * [https://play.google.com/store/apps/details?id=com.ahoostudio.chitchat&hl=en](https://play.google.com/store/apps/details?id=com.ahoostudio.chitchat&hl=en)
 
 **ChitChat-RFL IOS client.**
 * Wait for deploy to store.
+* Please contact developer to get "[TestFlight](https://developer.apple.com/testflight/)" beta app. Now v.0.1.1
 
 **How to use**.
 * ลงทะเบียนเข้าใช้จากหน้า web client.

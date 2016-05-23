@@ -2,7 +2,7 @@
 * [Stalk architecture overview.](https://github.com/mzget/stalk-ionic-sample/wiki/Stalk-Architecture-Overview)
 * [ChitChat data structure diagram.](https://github.com/mzget/stalk-ionic-sample/wiki/ChitChat-Data-Structure-Diagram)
 
-### Welcome to the stalk-ionic-sample wiki!
+**Welcome to the stalk-ionic-sample wiki!**
 
 * **[Application architecture and data Flow](https://github.com/mzget/stalk-ionic-sample/wiki/Application-architecture-and-data-Flow)**
 * **[Client-side-data-models.](https://github.com/mzget/stalk-ionic-sample/wiki/Client-side-data-models.)**
@@ -12,7 +12,7 @@
 * **[A network connectivity handler.](https://github.com/mzget/stalk-ionic-sample/wiki/A-network-connectivity-handler.)**
 * [Message read detection](https://github.com/mzget/stalk-ionic-sample/wiki/Message-read-detection)
 
-### STALK Service Client API.
+**STALK Service Client API.**
 
 **Android Client.**
 [https://github.com/mzget/stalk-droid-client](https://github.com/mzget/stalk-droid-client)

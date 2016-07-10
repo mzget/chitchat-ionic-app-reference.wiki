@@ -28,9 +28,9 @@ ChitChat app provide a group by Org chart or project-base that created by team a
 * Please contact developer to get "[TestFlight](https://developer.apple.com/testflight/)" beta app. Now v.0.1.1
 
 **ChitChat desktop client**
-mac : https://drive.google.com/file/d/0B1n5kCEWJ0PzcnJndGwwTVBoc2c/view?usp=sharing
-win32 : https://drive.google.com/file/d/0B1n5kCEWJ0PzTDJJaDl1Wjh3WXc/view?usp=sharing
-win32-x64 : https://drive.google.com/file/d/0B1n5kCEWJ0PzUUluZHNFSE1NSWM/view?usp=sharing
+* mac : https://drive.google.com/file/d/0B1n5kCEWJ0PzcnJndGwwTVBoc2c/view?usp=sharing
+* win32 : https://drive.google.com/file/d/0B1n5kCEWJ0PzTDJJaDl1Wjh3WXc/view?usp=sharing
+* win32-x64 : https://drive.google.com/file/d/0B1n5kCEWJ0PzUUluZHNFSE1NSWM/view?usp=sharing
 
 **How to use**.
 * ลงทะเบียนเข้าใช้จากหน้า web client.

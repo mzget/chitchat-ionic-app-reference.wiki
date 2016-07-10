@@ -4,7 +4,7 @@
 * [For stable version v.0.1.3](http://chitchat.ahoo.co.th/www-old/web.html)
 * [For beta version v.0.2.0-rc](http://chitchat.animation-genius.com)
 
-**ChitChat desktop client**
+**ChitChat desktop client** use web-core-v.0.2.0b3
 * mac : http://chitchat.ahoo.co.th/clients/chitchat-darwin-x64.zip
 * win32 : http://chitchat.ahoo.co.th/clients/chitchat-win32-ia32.zip
 * win32-x64 : http://chitchat.ahoo.co.th/clients/chitchat-win32-x64.zip

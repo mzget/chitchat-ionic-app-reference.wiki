@@ -5,9 +5,9 @@
 * [For beta version v.0.2.0-rc](http://chitchat.animation-genius.com)
 
 **ChitChat desktop client**
-* mac : https://drive.google.com/file/d/0B1n5kCEWJ0PzcnJndGwwTVBoc2c/view?usp=sharing
-* win32 : https://drive.google.com/file/d/0B1n5kCEWJ0PzTDJJaDl1Wjh3WXc/view?usp=sharing
-* win32-x64 : https://drive.google.com/file/d/0B1n5kCEWJ0PzUUluZHNFSE1NSWM/view?usp=sharing
+* mac : http://chitchat.ahoo.co.th/clients/chitchat-darwin-x64.zip
+* win32 : http://chitchat.ahoo.co.th/clients/chitchat-win32-ia32.zip
+* win32-x64 : http://chitchat.ahoo.co.th/clients/chitchat-win32-x64.zip
 
 **ChitChat-RFL Android client.** (90% support for Android 6.0+)
 * [https://play.google.com/store/apps/details?id=com.ahoostudio.chitchat&hl=en](https://play.google.com/store/apps/details?id=com.ahoostudio.chitchat&hl=en)

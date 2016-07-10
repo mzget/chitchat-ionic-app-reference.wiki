@@ -17,7 +17,6 @@ ChitChat app provide a group by Org chart or project-base that created by team a
 
 **ChitChat-RFL Web client.**
 * [For stable version v.0.1.3](http://chitchat.ahoo.co.th/www-old/web.html)
-
 * [For beta version v.0.2.0-rc](http://chitchat.animation-genius.com)
 
 **ChitChat-RFL Android client.** (90% support for Android 6.0+)

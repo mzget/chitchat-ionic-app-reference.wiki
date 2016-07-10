@@ -1,23 +1,13 @@
-**Getting start with "ChitChat-RFL" Powered by ChitChat dedicate service.**
-
-**Features**
-
-ChitChat is a messaging platform for team communication.
-
-ChitChat_RFL is a messaging app dedicate for single company.
-
-ChitChat app provide a group by Org chart or project-base that created by team admin.
-- Organization chart group.
-- Project-base group.
-- Private group.
-- Direct message.
-- Support many type messages.
-- First class messages encrypted.
-- Support across all your devices. 
+# Download clients.
 
 **ChitChat-RFL Web client.**
 * [For stable version v.0.1.3](http://chitchat.ahoo.co.th/www-old/web.html)
 * [For beta version v.0.2.0-rc](http://chitchat.animation-genius.com)
+
+**ChitChat desktop client**
+* mac : https://drive.google.com/file/d/0B1n5kCEWJ0PzcnJndGwwTVBoc2c/view?usp=sharing
+* win32 : https://drive.google.com/file/d/0B1n5kCEWJ0PzTDJJaDl1Wjh3WXc/view?usp=sharing
+* win32-x64 : https://drive.google.com/file/d/0B1n5kCEWJ0PzUUluZHNFSE1NSWM/view?usp=sharing
 
 **ChitChat-RFL Android client.** (90% support for Android 6.0+)
 * [https://play.google.com/store/apps/details?id=com.ahoostudio.chitchat&hl=en](https://play.google.com/store/apps/details?id=com.ahoostudio.chitchat&hl=en)
@@ -25,11 +15,6 @@ ChitChat app provide a group by Org chart or project-base that created by team a
 **ChitChat-RFL IOS client.**
 * Wait for deploy to store.
 * Please contact developer to get "[TestFlight](https://developer.apple.com/testflight/)" beta app. Now v.0.1.1
-
-**ChitChat desktop client**
-* mac : https://drive.google.com/file/d/0B1n5kCEWJ0PzcnJndGwwTVBoc2c/view?usp=sharing
-* win32 : https://drive.google.com/file/d/0B1n5kCEWJ0PzTDJJaDl1Wjh3WXc/view?usp=sharing
-* win32-x64 : https://drive.google.com/file/d/0B1n5kCEWJ0PzUUluZHNFSE1NSWM/view?usp=sharing
 
 **How to use**.
 * ลงทะเบียนเข้าใช้จากหน้า web client.
@@ -41,4 +26,21 @@ ChitChat app provide a group by Org chart or project-base that created by team a
 
 [http://git.animation-genius.com/prathan/chitchatbugreport/issues](http://git.animation-genius.com/prathan/chitchatbugreport/issues)
 
-### PS. ถึงจะยังห่วยอยู่แต่ต้องช่วยๆกันทดลองใช้นะครับ
+## PS. ถึงจะยังห่วยอยู่แต่ต้องช่วยๆกันทดลองใช้นะครับ
+
+**Getting start with "ChitChat-RFL" Powered by Stalk messaging service.**
+
+**Features**
+
+ChitChat is a messaging platform for team communication. 
+
+ChitChat_RFL is a messaging app dedicate for single company. 
+
+ChitChat app provide a group by Org chart or project-base that created by team admin.
+- Organization chart group.
+- Project-base group.
+- Private group.
+- Direct message.
+- Support many type messages.
+- First class messages encrypted.
+- Support across all your devices. 

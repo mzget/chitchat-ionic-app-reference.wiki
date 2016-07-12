@@ -9,15 +9,16 @@
 * Fixed : Freezing right sidebar layout when user toggle sidebar. 
 * Upgrade : localforage offline storage to 1.4.1
 
-**What's New in Release 0.2.0b**
+**What's New in Release 0.2.0-rc**
 * Can copy text in chat messages list.
 * Text highlight for income, outcome messages.
 * Use angular-material dialog instead ionic-modal.
 * Displaying full size image in image dialog.
 * [Join beta version now.](http://chitchat.animation-genius.com)
 
-**Introducing "web-core" lib now v.0.2.0b3**
-* Pure chitchat app in javascript that can run both of browser and electron desktop app.
+**Introduce "web-core-lib" now v.0.2.0b3**
+* "web-core-lib" is a pure javascript chitchat app that can run both of browser and electron desktop app.
+* https://mz_nattapon@bitbucket.org/mz-soft-com/chitchat-core-scripts.git
 
 **How to clear cache when your browser is not update version.**
 

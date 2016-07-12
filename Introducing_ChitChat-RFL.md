@@ -1,4 +1,5 @@
 # Download clients.
+[Release notes.(web, desktop app)](https://github.com/mzget/stalk-ionic-sample/wiki/ChitChat-web-client-release-note)
 
 **ChitChat-RFL Web client.**
 (v.0.2.0b2)

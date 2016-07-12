@@ -1,9 +1,9 @@
-* [Getting started with chitchat-rfl](https://github.com/mzget/stalk-ionic-sample/wiki/Introducing_ChitChat-RFL)
-* [Stalk architecture overview.](https://github.com/mzget/stalk-ionic-sample/wiki/Stalk-Architecture-Overview)
-* [ChitChat data structure diagram.](https://github.com/mzget/stalk-ionic-sample/wiki/ChitChat-Data-Structure-Diagram)
+### [ChitChat-RFL the app that build on top of stalk service](https://github.com/mzget/stalk-ionic-sample/wiki/Introducing_ChitChat-RFL)
+
 
 **Welcome to the stalk-ionic-sample wiki!**
-
+* [Stalk architecture overview.](https://github.com/mzget/stalk-ionic-sample/wiki/Stalk-Architecture-Overview)
+* [ChitChat data structure diagram.](https://github.com/mzget/stalk-ionic-sample/wiki/ChitChat-Data-Structure-Diagram)
 * [Application architecture and data Flow](https://github.com/mzget/stalk-ionic-sample/wiki/Application-architecture-and-data-Flow)
 * [Client-side-data-models.](https://github.com/mzget/stalk-ionic-sample/wiki/Client-side-data-models.)
 * [Data-access-layer.](https://github.com/mzget/stalk-ionic-sample/wiki/Data-access-layer.)
@@ -27,7 +27,3 @@
 **STALK Service Server API.**
 
 [https://github.com/mzget/stalk-service-api/wiki](https://github.com/mzget/stalk-service-api/wiki)
-
-**Release Notes**
-
-[ChitChat-web-client-release-note](https://github.com/mzget/stalk-ionic-sample/wiki/ChitChat-web-client-release-note)

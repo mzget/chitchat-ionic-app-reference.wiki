@@ -9,11 +9,13 @@
 * Fixed : Freezing right sidebar layout when user toggle sidebar. 
 * Upgrade : localforage offline storage to 1.4.1
 
-**What's New in Release 0.2.0-rc**
+**What's New in Release 0.2.0b**
 * Can copy text in chat messages list.
 * Text highlight for income, outcome messages.
 * Use angular-material dialog instead ionic-modal.
 * Displaying full size image in image dialog.
+* Fixed: cannot login when verify session token fail or session expire.
+* Fixed: receive your own message notification.
 * [Join beta version now.](http://chitchat.animation-genius.com)
 
 **Introduce "web-core-lib" now v.0.2.0b3**

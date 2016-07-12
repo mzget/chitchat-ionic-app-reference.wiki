@@ -14,6 +14,7 @@
 * Text highlight for income, outcome messages.
 * Use angular-material dialog instead ionic-modal.
 * Displaying full size image in image dialog.
+* Fixed: cannot login when token verification fail.
 * [Join beta version now.](http://chitchat.animation-genius.com)
 
 

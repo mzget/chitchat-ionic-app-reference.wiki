@@ -20,7 +20,7 @@
 
 **Introduce "web-core-lib" now v.0.2.0b3**
 * "web-core-lib" is a pure javascript chitchat app that can run both of browser and electron desktop app.
-* [chitchat-webcore-project](https://mz_nattapon@bitbucket.org/mz-soft-com/chitchat-core-scripts.git)
+* [chitchat-webcore-project](https://www.npmjs.com/package/chitchat-core-scripts)
 
 **How to clear cache when your browser is not update version.**
 

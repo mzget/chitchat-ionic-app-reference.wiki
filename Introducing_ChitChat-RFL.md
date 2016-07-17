@@ -2,9 +2,8 @@
 [Release notes.(web, desktop app)](https://github.com/mzget/stalk-ionic-sample/wiki/ChitChat-web-client-release-note)
 
 **ChitChat-RFL Web client.**
-(v.0.2.0b2)
 * [For stable version v.0.1.3](http://chitchat.ahoo.co.th/www-old/web.html)
-* [For beta version v.0.2.0-rc](http://chitchat.animation-genius.com)
+* [For beta version v.0.2.0b4](http://chitchat.animation-genius.com)
 
 **ChitChat desktop client** 
 (use **web-core**-v.0.2.0b3)

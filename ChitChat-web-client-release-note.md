@@ -16,7 +16,7 @@
 * Displaying full size image in image dialog.
 * Fixed: cannot login when verify session token fail or session expire.
 * Fixed: receive your own message notification.
-* Fixed: Signing timeout when login failed. 
+* Fixed: authentication timeout. 
 * [Join beta version now.](http://chitchat.animation-genius.com)
 
 **Introduce "web-core-lib" now v.0.2.0b5**

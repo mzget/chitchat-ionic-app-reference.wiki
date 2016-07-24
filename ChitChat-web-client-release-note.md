@@ -18,7 +18,7 @@
 * Fixed: receive your own message notification.
 * [Join beta version now.](http://chitchat.animation-genius.com)
 
-**Introduce "web-core-lib" now v.0.2.0b3**
+**Introduce "web-core-lib" now v.0.2.0b5**
 * "web-core-lib" is a pure javascript chitchat app that can run both of browser and electron desktop app.
 * [chitchat-webcore-project](https://www.npmjs.com/package/chitchat-core-scripts)
 

@@ -7,9 +7,9 @@
 
 **ChitChat desktop client** 
 (use **web-core**-v.0.2.0b5)
-* mac : http://chitchat.ahoo.co.th/clients/chitchat-darwin-x64.zip
-* win32 : http://chitchat.ahoo.co.th/clients/chitchat-win32-ia32.zip
-* win32-x64 : http://chitchat.ahoo.co.th/clients/chitchat-win32-x64.zip
+* mac : http://chitchat.ahoo.co.th/clients/ChitChat-darwin-x64.zip
+* win32 : http://chitchat.ahoo.co.th/clients/ChitChat-win32-ia32.zip
+* win32-x64 : http://chitchat.ahoo.co.th/clients/ChitChat-win32-x64.zip
 
 **ChitChat-RFL Android client.** (90% support for Android 6.0+)
 * [https://play.google.com/store/apps/details?id=com.ahoostudio.chitchat&hl=en](https://play.google.com/store/apps/details?id=com.ahoostudio.chitchat&hl=en)

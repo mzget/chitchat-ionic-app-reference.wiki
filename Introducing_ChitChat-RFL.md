@@ -3,10 +3,10 @@
 
 **ChitChat-RFL Web client.**
 * [For stable version v.0.1.3](http://chitchat.ahoo.co.th/www-old/web.html)
-* [For beta version v.0.2.0b4](http://chitchat.animation-genius.com)
+* [For beta version v.0.2.0b5](http://chitchat.animation-genius.com)
 
 **ChitChat desktop client** 
-(use **web-core**-v.0.2.0b4)
+(use **web-core**-v.0.2.0b5)
 * mac : http://chitchat.ahoo.co.th/clients/chitchat-darwin-x64.zip
 * win32 : http://chitchat.ahoo.co.th/clients/chitchat-win32-ia32.zip
 * win32-x64 : http://chitchat.ahoo.co.th/clients/chitchat-win32-x64.zip

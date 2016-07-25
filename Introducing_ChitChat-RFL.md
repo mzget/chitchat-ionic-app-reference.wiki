@@ -3,7 +3,7 @@
 
 **ChitChat-RFL Web client.**
 * [For stable version v.0.1.3](http://chitchat.ahoo.co.th/www-old/web.html)
-* [For beta version v.0.2.0b5](http://chitchat.animation-genius.com)
+* [For beta version v.0.2.0b6](http://chitchat.animation-genius.com)
 
 **ChitChat desktop client** 
 (use **web-core**-v.0.2.0b5)

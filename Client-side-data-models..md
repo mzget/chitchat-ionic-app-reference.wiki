@@ -20,7 +20,7 @@ Three data collections above same like server-side used. But client-side we need
         private RealmUnreadMessageBody message; 
     }
 
-```json
+```javascript
 
 Edited 23/9/2015 Database Model. added who_readed_message information.
 User documents  {

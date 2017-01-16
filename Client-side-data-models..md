@@ -19,3 +19,73 @@ Three data collections above same like server-side used. But client-side we need
         private int count;
         private RealmUnreadMessageBody message; 
     }
+
+```json
+
+Edited 23/9/2015 Database Model. added who_readed_message information.
+User documents  {
+_id :
+displayname :
+username :   
+password :
+firstname :
+lastname :
+tel :
+mail :
+image:
+role : { personnel = 0, section_chief =1 , department_chief = 2, division_chief = 3, admin = 4 }
+department :
+jobLevel : { 
+employees = 0, //Individual Contributor,
+    	junior = 1, //Professionals, 
+    	senior, //Managers and Senior Technical Professionals,
+    	directors, //Directors,
+    	vice_president //Vice President,
+}
+jobPosition :
+status :
+roomAccess : [{ roomId: String, accessTime: Date }]
+memberOfRoom : [string]
+favoriteUsers: [ string ] // user_id
+favoriteGroups: [ string ] // room_id
+closedNoticeUsers :  [string]
+closedNoticeGroups : [string]
+deviceTokens : [string]
+    }
+
+Room  Documents. {
+_id :
+nodeId :
+type : { organizationGroup = 0 , projectBase = 1, privateGroup = 2, privateChat = 3 }
+members : [ {
+id :
+role : 
+	joinTime :
+status :
+jobPosition : 
+}]
+name :
+image :
+description :
+createTime :
+status : { active = 0, disable = 1, delete = 2 }
+}
+
+ Message Documents.  {
+id :rid :
+type : { Text = 0, Image = 1, Video = 2, Voice =3 }
+body :
+duration:
+resolution:
+sender :
+createTime :
+reader :  string[ ] // id of members
+meta: {
+    duration: string;
+    thumbnail:string;
+    name: string;
+    mimeType: string;
+    size: string;
+}
+}
+```

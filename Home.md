@@ -17,8 +17,11 @@
 **Android Java.**
 [https://github.com/mzget/stalk-droid-client](https://github.com/mzget/stalk-droid-client)
 
-**Universal JavaScript.**
-[https://github.com/mzget/stalk-javascript-client](https://github.com/mzget/stalk-javascript-client)
+**Universal JavaScript.** [https://github.com/mzget/stalk-javascript-client](https://github.com/mzget/stalk-javascript-client)
+- [x] react-native 
+- [x] react
+- [x] node.js
+
 
 **Unity3D C#**
 [https://github.com/mzget/stalk-c-sharp-unity3d-client](https://github.com/mzget/stalk-c-sharp-unity3d-client)

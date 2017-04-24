@@ -12,7 +12,7 @@
 * [A network connectivity handler.](https://github.com/mzget/stalk-ionic-sample/wiki/A-network-connectivity-handler.)
 * [Message read detection](https://github.com/mzget/stalk-ionic-sample/wiki/Message-read-detection)
 
-**STALK Service Client API.**
+### STALK Client API.
 
 **Android Client.**
 [https://github.com/mzget/stalk-droid-client](https://github.com/mzget/stalk-droid-client)
@@ -22,8 +22,3 @@
 
 **Unity3D C# Client**
 [https://github.com/mzget/stalk-c-sharp-unity3d-client](https://github.com/mzget/stalk-c-sharp-unity3d-client)
-
-
-**STALK Service Server API.**
-
-[https://github.com/mzget/stalk-service-api/wiki](https://github.com/mzget/stalk-service-api/wiki)

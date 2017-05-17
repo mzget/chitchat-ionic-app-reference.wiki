@@ -11,6 +11,8 @@
 * [VOIP-feature](https://github.com/mzget/stalk-ionic-sample/wiki/VOIP-feature.)
 * [A network connectivity handler.](https://github.com/mzget/stalk-ionic-sample/wiki/A-network-connectivity-handler.)
 * [Message read detection](https://github.com/mzget/stalk-ionic-sample/wiki/Message-read-detection)
+* [Server-Availability](https://github.com/mzget/stalk-ionic-sample/wiki/Server-Availability)
+
 
 ### Stalk client SDK.
 

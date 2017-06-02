@@ -13,6 +13,9 @@
 * [Message read detection](https://github.com/mzget/stalk-ionic-sample/wiki/Message-read-detection)
 * [Server-Availability](https://github.com/mzget/stalk-ionic-sample/wiki/Server-Availability)
 
+### Stalk
+A fast, scalable, distributed long polling realtime architecture.
+
 
 ### Stalk client SDK.
 

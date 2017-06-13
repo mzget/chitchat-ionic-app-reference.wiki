@@ -11,9 +11,9 @@
 * [VOIP-feature](https://github.com/mzget/stalk-ionic-sample/wiki/VOIP-feature.)
 * [A network connectivity handler.](https://github.com/mzget/stalk-ionic-sample/wiki/A-network-connectivity-handler.)
 * [Message read detection](https://github.com/mzget/stalk-ionic-sample/wiki/Message-read-detection)
+***
+* [Chitchat Program Spec](https://github.com/mzget/chitchat-ionic-app/wiki/Program-spec)
 
 ### Development progress report.
 https://docs.google.com/spreadsheets/d/1cKck_IQMz2-jq2LVmvrZju8cIgTNElibX8PjVdPo928/edit?usp=sharing
-
-* [Chitchat Program Spec](https://github.com/mzget/chitchat-ionic-app/wiki/Program-spec)
  

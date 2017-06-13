@@ -15,5 +15,5 @@
 ### Development progress report.
 https://docs.google.com/spreadsheets/d/1cKck_IQMz2-jq2LVmvrZju8cIgTNElibX8PjVdPo928/edit?usp=sharing
 
-[Program Spec](https://github.com/mzget/chitchat-ionic-app/wiki/Program-spec)
+[Chitchat Program Spec](https://github.com/mzget/chitchat-ionic-app/wiki/Program-spec)
  

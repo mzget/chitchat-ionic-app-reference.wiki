@@ -69,25 +69,25 @@ https://docs.google.com/spreadsheets/d/1cKck_IQMz2-jq2LVmvrZju8cIgTNElibX8PjVdPo
 ### Secret Chat.
 * [ ] ไม่เก็บข้อมูล ลง persisted layer.
  
-VOIP. 
-Voice call. 
-One to one. 
-Conference. 
-Video chat  
-One to one 
-Conference 
+### VOIP. 
+* [ ] Voice call. 
+* [ ] One to one. 
+* [ ] Conference. 
+* [ ] Video chat  
+* [ ] One to one 
+* [ ] Conference 
  
-Wall. 
-- Post. 
-Text. 
-Image. 
-Video 
-Simple text file. 
-- Comment. 
-Text. 
-Image. 
-Sticker. 
-- Like. 
+### Wall. 
+* [ ] Post. 
+* [ ] Text. 
+* [ ] Image. 
+* [ ] Video 
+* [ ] Simple text file. 
+* [ ] Comment. 
+* [ ] Text. 
+* [ ] Image. 
+* [ ] Sticker. 
+* [ ] Like. 
  
  
 Sticker shop. 

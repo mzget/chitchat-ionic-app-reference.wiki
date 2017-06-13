@@ -9,10 +9,10 @@
  
 ### Groups : 
   **Organization group.**
-  - [ ] Admin create group from back-end.
-  - [ ] View hierarchy of organize chart. 
-  - [ ] View members in each organize node. 
-  - [ ] Chat.
+  - [ ] Admin can create by org-chart.
+  - [ ] Group member edit by org-chart. 
+  - [ ] Group admin can edit group detail. 
+  - [x] Chat.
   - [ ] Wall.
   - [ ] File transfer over organize node. Track by head or admin of organize node
  

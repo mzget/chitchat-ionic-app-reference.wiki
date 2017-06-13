@@ -26,8 +26,10 @@
   - [ ] By back-end
  
   **Private group.** 
-  - [ ] User can create 
-  - [ ] Chat. 
+  - [X] User can create 
+  - [X] User can edit member.
+  - [X] User can edit group detail.
+  - [X] Chat. 
   - [ ] Wall. 
  
 ### Features : 

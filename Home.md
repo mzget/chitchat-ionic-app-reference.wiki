@@ -25,47 +25,39 @@ https://docs.google.com/spreadsheets/d/1cKck_IQMz2-jq2LVmvrZju8cIgTNElibX8PjVdPo
  * Unlimited create private group. 
  
 ### Groups : 
-  **Organization group.** 
-    * Admin create group from back-end. 
-    * View hierarchy of organize chart. 
-    * View members in each organize node. 
-    * Chat. 	
-    * Wall. 
-    * File transfer over organize node. Track by head or admin of organize node
+  **Organization group.**
+  - [ ] Admin create group from back-end.
+  - [ ] View hierarchy of organize chart. 
+  - [ ] View members in each organize node. 
+  - [ ] Chat.
+  - [ ] Wall.
+  - [ ] File transfer over organize node. Track by head or admin of organize node
  
   **Project base group.** 
-    * Admin create group from back-end. 
-    * Chat. 
-    * Wall. 
-    * Head of department can create group from back-end. 
-    * Head of department can invite user and define job responsibility of user in project. 
-    * By front-end.  
-    * By back-end
+  - [ ] Admin create group from back-end. 
+  - [ ] Chat. 
+  - [ ] Wall. 
+  - [ ] Head of department can create group from back-end. 
+  - [ ] Head of department can invite user and define job responsibility of user in project. 
+  - [ ] By front-end.  
+  - [ ] By back-end
  
   **Private group.** 
-    * User can create 
-    * Chat. 
-    * Wall. 
+  - [ ] User can create 
+  - [ ] Chat. 
+  - [ ] Wall. 
  
+### Features : 
  
- 
- 
- 
- 
- 
- 
- 
-Features : 
- 
-Chat. 
-Text encryption. 
-Limited size a secure file transfer. 
-Image. 
-Voice. 
-Video. 
-Simple text file. 
-Link for cloud drive.
-Exception unsecure file format. 
+ **Chat.** 
+ * [ ] Text encryption. 
+ * [ ] Limited size a secure file transfer. 
+ * [ ] Image. 
+ * [ ] Voice. 
+ * [ ] Video. 
+ * [ ] Simple text file. 
+ * [ ] Link for cloud drive.
+ * [ ] Exception unsecure file format. 
 Sticker. 
  Normal sticker. 
 Animated sticker. 

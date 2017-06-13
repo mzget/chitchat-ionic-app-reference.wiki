@@ -37,28 +37,27 @@
  **Chat.** 
  * [ ] Text encryption. 
  * [ ] Limited size a secure file transfer. 
- * [ ] Image. 
- * [ ] Voice. 
- * [ ] Video. 
- * [ ] Simple text file. 
+ * [x] Image. 
+ * [x] Voice. 
+ * [x] Video. 
+ * [x] Simple text file. 
  * [ ] Link for cloud drive.
  * [ ] Exception unsecure file format. 
- * [ ] Sticker. 
- * [ ] Normal sticker.
+ * [x] Sticker. 
  * [ ] Animated sticker. 
  * [ ] Audio sticker. 
- * [ ] Save file to device. 
+ * [x] Save file to device. 
  * [ ] Share location. 
- * [ ] Message tracking list of user who read it.
+ * [x] Message tracking list of user who read it.
  
 ### Secret Chat.
 * [ ] ไม่เก็บข้อมูล ลง persisted layer.
  
 ### VOIP. 
-* [ ] Voice call. 
+ **Voice call** 
 * [ ] One to one. 
 * [ ] Conference. 
-* [ ] Video chat  
+ **Video call**  
 * [ ] One to one 
 * [ ] Conference 
  

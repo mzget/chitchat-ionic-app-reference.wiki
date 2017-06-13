@@ -17,14 +17,14 @@ https://docs.google.com/spreadsheets/d/1cKck_IQMz2-jq2LVmvrZju8cIgTNElibX8PjVdPo
 
 ### Program spec
 
-Account :  
+**Account** :  
  * Account (All member is an organization account)
  * View profile 
  * Chat
  * VOIP
  * Unlimited create private group. 
  
-Groups. 
+**Groups** : 
 Organization group. 
 Admin create group from back-end. 
 View hierarchy of organize chart. 
@@ -33,7 +33,7 @@ Chat.
 Wall. 
 File transfer over organize node. Track by head or admin of organize node
  
-Project base group. 
+**Project base group.** 
 Admin create group from back-end. 
 Chat. 
 Wall. 
@@ -42,7 +42,7 @@ Head of department can invite user and define job responsibility of user in proj
 By front-end.  
 By back-end
  
-Private group. 
+**Private group.** 
 - User can create 
 - Chat. 
 - Wall. 

@@ -58,16 +58,16 @@ https://docs.google.com/spreadsheets/d/1cKck_IQMz2-jq2LVmvrZju8cIgTNElibX8PjVdPo
  * [ ] Simple text file. 
  * [ ] Link for cloud drive.
  * [ ] Exception unsecure file format. 
-Sticker. 
- Normal sticker. 
-Animated sticker. 
-Audio sticker. 
-Save file to device. 
-Share location. 
-Message tracking list of user who read it.
+ * [ ] Sticker. 
+ * [ ] Normal sticker.
+ * [ ] Animated sticker. 
+ * [ ] Audio sticker. 
+ * [ ] Save file to device. 
+ * [ ] Share location. 
+ * [ ] Message tracking list of user who read it.
  
-Secret Chat.
-ไม่เก็บข้อมูล ลง persisted layer.
+### Secret Chat.
+* [ ] ไม่เก็บข้อมูล ลง persisted layer.
  
 VOIP. 
 Voice call. 

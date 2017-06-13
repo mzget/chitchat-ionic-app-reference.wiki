@@ -89,11 +89,10 @@ https://docs.google.com/spreadsheets/d/1cKck_IQMz2-jq2LVmvrZju8cIgTNElibX8PjVdPo
 * [ ] Sticker. 
 * [ ] Like. 
  
+### Sticker shop. 
+* [ ] Company Sticker store. 
+* [ ] Public shop. 
  
-Sticker shop. 
-Company Sticker store. 
-Public shop. 
- 
-Theme 
-Layout color 
+### Theme 
+* [ ] Layout color 
  

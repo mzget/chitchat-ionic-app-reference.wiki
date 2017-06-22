@@ -47,7 +47,7 @@
  * [ ] Animated sticker. 
  * [ ] Audio sticker. 
  * [x] Save file to device. 
- * [ ] Share location. 
+ * [x] Share location. 
  * [x] Message tracking list of user who read it.
  
 ### Secret Chat.

@@ -12,7 +12,4 @@
 * [A network connectivity handler.](https://github.com/mzget/stalk-ionic-sample/wiki/A-network-connectivity-handler.)
 * [Message read detection](https://github.com/mzget/stalk-ionic-sample/wiki/Message-read-detection)
 ***
-
-### Development progress report.
-https://docs.google.com/spreadsheets/d/1cKck_IQMz2-jq2LVmvrZju8cIgTNElibX8PjVdPo928/edit?usp=sharing
  
